@@ -1,5 +1,5 @@
 # SUBCHAPTER 1
-# ALL OCCUPANCIES—GENERAL PROVISIONS
+## ALL OCCUPANCIES—GENERAL PROVISIONS
 
 
 (a)	Buildings Covered. The provisions of Part 6 apply to all buildings:
